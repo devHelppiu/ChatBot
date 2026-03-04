@@ -1,0 +1,7 @@
+flask==3.1.*
+requests==2.32.*
+openai==1.68.*
+python-dotenv==1.1.*
+gunicorn==23.0.*
+firebase-admin==7.2.*
+firebase-functions==0.4.*
